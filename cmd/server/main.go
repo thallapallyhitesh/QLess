@@ -38,13 +38,13 @@ func main() {
 	router := routes.Register(handler, cfg.JWTSecret)
 
 	server := &http.Server{
-		Addr:    ":" + cfg.Port,
+		Addr:    ":" + cfg.PORT,
 		Handler: router,
 	}
 
 	fmt.Println(cfg)
 
-	log.Println("Server started on :" + cfg.Port)
+	log.Println("Server started on :" + cfg.PORT)
 
 	err = server.ListenAndServe()
 	if err != nil {

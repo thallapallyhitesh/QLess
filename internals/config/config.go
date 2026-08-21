@@ -9,7 +9,7 @@ import (
 )
 
 type Config struct{
-	Port string
+	PORT string
 
 	DBHost     string
 	DBPort     string
@@ -28,7 +28,7 @@ func Load() *Config {
 	}
 
 	return &Config{
-		Port:os.Getenv("Port"),
+		PORT:os.Getenv("PORT"),
 
 		DBHost: os.Getenv("DB_HOST"),
 		DBPort: os.Getenv("DB_PORT"),
